@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ServeEase connects you with trusted local service professionals.">
+  <title>ServeEase | Local Services, Made Easy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">Trusted local professionals, right at your doorstep <span>✦</span> Simple booking. Better living.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ServeEase home"><span class="brand-mark">S</span> Serve<span>Ease</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="active">Home</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#about">About</a>
+    </nav>
+    <div class="header-actions"><button class="btn btn-quiet" id="loginOpen">Log in</button><button class="btn btn-primary" id="registerOpen">Get started <span>↗</span></button></div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR NEIGHBOURHOOD, MADE EASIER</div>
+        <h1>Good help is<br>closer than <em>you think.</em></h1>
+        <p class="hero-description">From quick fixes to home refreshes, discover trusted local professionals and book the help you need without the hassle.</p>
+        <div class="hero-actions"><a href="#services" class="btn btn-primary btn-large">Explore services <span>↗</span></a><a href="#how" class="text-link">See how it works <span>→</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>R</span><span>A</span><span>K</span><span>+</span></div><div><strong>Local help, made simple</strong><small>One platform. Everyday solutions.</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1100&q=85" alt="Professional home service worker"></div>
+        <div class="floating-card rating-card"><span class="rating-star">★</span><div><strong>Quality you can count on</strong><small>Explore verified local experts</small></div></div>
+        <div class="floating-card service-note"><span class="note-icon">⌂</span><div><strong>Your home, in good hands</strong><small>Book a service in minutes</small></div></div>
+        <div class="hero-orbit"></div>
+      </div>
+    </section>
+
+    <section class="search-strip section-wrap">
+      <div class="search-label"><span class="search-icon">⌕</span><div><strong>What do you need help with?</strong><small>Find the right service for your home</small></div></div>
+      <div class="search-control"><input id="serviceSearch" type="search" placeholder="Try “AC repair” or “cleaning”" aria-label="Search services"><button class="btn btn-primary" id="searchButton">Search <span>→</span></button></div>
+    </section>
+
+    <section class="section-wrap services-section" id="services">
+      <div class="section-heading"><div><div class="eyebrow">OUR SERVICES</div><h2>Little fixes. <em>Big relief.</em></h2><p>Find reliable help for the things that keep your home running.</p></div><a class="text-link desktop-link" href="#services">Browse all services <span>→</span></a></div>
+      <div class="service-grid" id="serviceGrid">
+        <article class="service-card" data-service="Electrician"><div class="service-art art-blue">⚡</div><div class="service-info"><span class="service-kicker">REPAIRS & INSTALLATION</span><h3>Electrician</h3><p>Switches, wiring and everyday electrical fixes.</p><button class="card-link book-service" data-service="Electrician">Book a service <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Plumbing"><div class="service-art art-peach">🔧</div><div class="service-info"><span class="service-kicker">FIXES & MAINTENANCE</span><h3>Plumbing</h3><p>Leaks, taps and plumbing help when you need it.</p><button class="card-link book-service" data-service="Plumbing">Book a service <span>↗</span></button></div></article>
+        <article class="service-card" data-service="AC Repair"><div class="service-art art-lilac">❄</div><div class="service-info"><span class="service-kicker">COOLING & COMFORT</span><h3>AC repair</h3><p>Keep your space comfortable in every season.</p><button class="card-link book-service" data-service="AC Repair">Book a service <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Home Cleaning"><div class="service-art art-green">✧</div><div class="service-info"><span class="service-kicker">HOME CARE</span><h3>Home cleaning</h3><p>Fresh, tidy spaces with a little expert help.</p><button class="card-link book-service" data-service="Home Cleaning">Book a service <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Carpentry"><div class="service-art art-yellow">▤</div><div class="service-info"><span class="service-kicker">FURNITURE & WOODWORK</span><h3>Carpentry</h3><p>Repairs, fittings and custom woodwork.</p><button class="card-link book-service" data-service="Carpentry">Book a service <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Painting"><div class="service-art art-pink">▨</div><div class="service-info"><span class="service-kicker">HOME MAKEOVERS</span><h3>Painting</h3><p>Give your walls and rooms a fresh new look.</p><button class="card-link book-service" data-service="Painting">Book a service <span>↗</span></button></div></article>
+      </div>
+      <p class="empty-state hidden" id="emptyState">No matching services found. Try another search.</p>
+    </section>
+
+    <section class="how-section" id="how"><div class="section-wrap"><div class="section-heading centered"><div><div class="eyebrow">A BETTER WAY TO BOOK</div><h2>Help is just <em>three steps away.</em></h2><p>Getting things done should feel this easy.</p></div></div>
+      <div class="steps-grid"><article class="step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Find your service</h3><p>Explore services and choose what your home needs.</p></article><article class="step"><span class="step-number">02</span><div class="step-icon">▣</div><h3>Choose a time</h3><p>Share your details and request a convenient slot.</p></article><article class="step"><span class="step-number">03</span><div class="step-icon">✓</div><h3>Get it done</h3><p>Your provider can accept the request and complete the job.</p></article></div>
+    </div></section>
+
+    <section class="trust-section section-wrap" id="about"><div class="trust-copy"><div class="eyebrow">WHY SERVEEASE</div><h2>More time for what <em>matters.</em></h2><p>ServeEase brings customers and local service professionals together in one convenient place. Clear requests, simple booking and a smoother experience from start to finish.</p><a href="#services" class="btn btn-dark">Find a service <span>↗</span></a></div><div class="trust-panel"><div class="trust-symbol">✳</div><h3>Local expertise.<br>Thoughtful service.</h3><p>Discover everyday home services with a simple, organised booking experience.</p><div class="trust-line"></div><div class="trust-mini"><span>01</span> Easy discovery <span>02</span> Simple requests <span>03</span> Clear updates</div></div></section>
+
+    <section class="cta-section"><div class="section-wrap cta-inner"><div><div class="eyebrow light">READY WHEN YOU ARE</div><h2>Make your next to-do<br><em>a little easier.</em></h2></div><a href="#services" class="btn btn-white">Explore services <span>↗</span></a></div></section>
+  </main>
+
+  <footer class="footer"><div class="section-wrap footer-inner"><div><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span> Serve<span>Ease</span></a><p>Local services, made easy.</p></div><div class="footer-links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#about">About</a><a href="mailto:hello@serveease.example">Contact</a></div><small>© <span id="year"></span> ServeEase. Internship project demo.</small></div></footer>
+  <div class="toast" id="toast" role="status"></div>
+
+  <!-- Account and booking dialogs -->
+  <dialog class="modal" id="accountModal"><form method="dialog" class="modal-close-form"><button class="modal-close" aria-label="Close">×</button></form><div class="modal-content"><div class="eyebrow">WELCOME TO SERVEEASE</div><h2 id="accountTitle">Create your account</h2><p class="modal-subtitle">This is a frontend demo. Choose a role to explore its dashboard.</p><form id="accountForm"><label>Your name<input id="userName" required placeholder="Enter your name"></label><label>Email address<input id="userEmail" type="email" required placeholder="you@example.com"></label><label>Explore as<select id="userRole"><option value="Customer">Customer</option><option value="Provider">Service Provider</option><option value="Admin">Admin</option></select></label><button class="btn btn-primary full-width" type="submit">Continue <span>→</span></button></form></div></dialog>
+  <dialog class="modal" id="bookingModal"><form method="dialog" class="modal-close-form"><button class="modal-close" aria-label="Close">×</button></form><div class="modal-content"><div class="eyebrow">BOOK A LOCAL PROFESSIONAL</div><h2>Request a service</h2><p class="modal-subtitle">Add a few details to create your booking request.</p><form id="bookingForm"><label>Service<input id="bookingService" readonly></label><label>Your name<input id="bookingName" required placeholder="Enter your name"></label><label>Preferred date<input id="bookingDate" type="date" required></label><label>Address<input id="bookingAddress" required placeholder="Street, area, city"></label><label>Additional details<textarea id="bookingNotes" rows="3" placeholder="Tell us a little about the work"></textarea></label><button class="btn btn-primary full-width" type="submit">Confirm request <span>→</span></button></form></div></dialog>
+
+  <dialog class="modal dashboard-modal" id="dashboardModal"><form method="dialog" class="modal-close-form"><button class="modal-close" aria-label="Close">×</button></form><div class="modal-content"><div class="eyebrow">SERVEEASE WORKSPACE</div><h2 id="dashboardTitle">Your dashboard</h2><p class="modal-subtitle" id="dashboardSubtitle"></p><div id="dashboardContent"></div></div></dialog>
+  <script src="js/script.js"></script>
+</body>
+</html>
